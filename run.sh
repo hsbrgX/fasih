@@ -1,1 +1,1 @@
-pkg update && pkg upgrade -y && pkg install python && pip install aiohttp && cd fasih && python cek_nomor_meter.py
+pkg update && pkg upgrade -y && pkg install python && pip install aiohttp && python cek_nomor_meter.py
